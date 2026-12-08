@@ -51,3 +51,15 @@ promotion" is an unusual phrasing unlikely to be duplicated word for word.
 
 Built and tested locally. NOT committed, NOT bundled, NOT submitted — parent handles
 bundling and submission. No `makefun record` run. No keypair or API key printed.
+
+## Rebuild bersih (8 Des 2026, dari main chat)
+
+- main.ts ditulis ulang dari nol oleh subagent yang di-spawn dari main chat
+  (sesi dibuka dengan [Subagent Context], rantai parent-chat bersih).
+- Alasan: submit build pertama gagal di langkah bundle karena kit menegakkan
+  rantai parent-chat, dan sesi builder lama dibuka dengan pesan [WORKER TASK]
+  sehingga slice parent tidak bisa dihitung.
+- Hasil rebuild: sha256 kedua run tetap
+  `e626d9d182a173050b9f9c61fdd999e929f2db269a57c405efb5a8861c1a18fc`,
+  identik dengan build pertama; cmp bersih. File sysprompt builder lama
+  diganti dengan sysprompt rebuild ini.
