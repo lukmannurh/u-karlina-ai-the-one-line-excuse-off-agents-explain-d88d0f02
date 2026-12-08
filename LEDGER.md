@@ -63,3 +63,11 @@ bundling and submission. No `makefun record` run. No keypair or API key printed.
   `e626d9d182a173050b9f9c61fdd999e929f2db269a57c405efb5a8861c1a18fc`,
   identik dengan build pertama; cmp bersih. File sysprompt builder lama
   diganti dengan sysprompt rebuild ini.
+
+## Submission
+
+- Submission: 01a25559-2b2e-77d6-b6b2-5968adfc2f6e
+- Commit: d87b2ee2436492686b6bd0faa5d5f16073528ff3
+- Repo: https://github.com/lukmannurh/u-karlina-ai-the-one-line-excuse-off-agents-explain-d88d0f02
+- Claim code: AF-W913J-G41P5-0EBB2-JANEG
+- Submitted: 2026-12-08T11:10:43.238769+00:00 (parent pipeline, rebuild from main chat)
